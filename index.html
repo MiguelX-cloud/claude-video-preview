@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Anyone Watching? X</title>
+<meta name="claude:search" content="Sitio oficial de Anyone Watching? X, un juego de plataformas y acción 2D para PC ambientado en un teatro de sombras, con estética de telón rojo y papel recortado. Incluye historia, características, galería de capturas, personajes, requisitos y controles, descarga, kit de prensa, créditos, formulario de contacto y aviso de privacidad. Landing de juego indie, metroidvania corto en español, inglés y francés, con tráilers y cuenta regresiva al estreno.">
+<meta name="description" content="Anyone Watching? X es un juego de plataformas y acción 2D para PC, ambientado en un teatro de sombras. Eres la sombra de un rey y acabas de cortarte los hilos. Juego indie en español.">
+<meta property="og:title" content="Anyone Watching? X"><meta property="og:description" content="Una función de sombras en tres actos. Plataformas y acción 2D para PC."><meta property="og:image" content="assets/portada.jpg"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%237a1420'/%3E%3Ctext x='16' y='23' font-size='20' font-weight='700' text-anchor='middle' fill='%23d9a441' font-family='serif'%3E?%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE ocasion: cartel de teatro de sombras, solemne con humor oscuro
+   IDEA un programa de teatro: telon rojo, papel crema recortado, hilo de costura
+   PICTURE la portada del juego a todo lo ancho, con foco que sigue al cursor
+   COLOUR tinta #120c0a, papel #f2e2c0, rojo telon #7a1420, dorado #d9a441
+   TYPE Playfair Display 900 (titulos de cartel) + Inter
+   LAYOUT bandas alternas tinta y papel separadas por un volante de telon; texto y capturas en columnas */
+:root{color-scheme:dark;--ink:#120c0a;--paper:#f2e2c0;--red:#7a1420;--gold:#d9a441;--nar:#2a1a12;--mut:#c9b78f}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--ink);color:var(--paper);font:16px/1.65 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif;line-height:1.08;margin:0;text-wrap:balance}
+a{color:inherit}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.band{padding:clamp(48px,7vw,96px) max(5vw,16px)}
+.in{max-width:1180px;margin:0 auto}
+.paper{background:var(--paper);color:var(--nar)}
+.paper .mut{color:#5a4535}
+h2{font-size:clamp(32px,4.6vw,52px);font-weight:900;letter-spacing:-.01em;margin-bottom:12px}
+.sub{max-width:62ch;color:var(--mut);margin:0 0 32px}
+.paper .sub{color:#5a4535}
+.valance{height:30px;background:radial-gradient(circle at 24px 0,var(--red) 21px,var(--gold) 21px 24px,#0000 24.5px) 0 0/48px 30px repeat-x}
+.valance.p{background:radial-gradient(circle at 24px 0,var(--red) 21px,var(--gold) 21px 24px,#0000 24.5px) 0 0/48px 30px repeat-x,var(--paper)}
+nav{position:fixed;inset:0 0 auto 0;z-index:40;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px max(3vw,14px);background:#120c0aee;border-bottom:2px solid var(--red);backdrop-filter:blur(6px)}
+nav b{font:900 17px 'Playfair Display',serif;color:var(--gold);white-space:nowrap;text-decoration:none}
+nav .l{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+nav .l a{flex:none;padding:10px 12px;font-size:14px;text-decoration:none;color:var(--mut);border-radius:8px}
+nav .l a:hover,nav .l a:focus-visible{color:var(--paper);background:#ffffff14;outline:none}
+nav .l a.cta{background:var(--red);color:var(--paper);font-weight:600}
+.hero{position:relative;padding-top:52px;background:var(--ink);--mx:50%;--my:30%}
+.hero img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:52px 0 0;pointer-events:none;background:radial-gradient(circle 38vw at var(--mx) var(--my),#ffe9b020,#0000 70%),linear-gradient(#0000 60%,#120c0a)}
+.hero .in{position:relative;z-index:2;margin-top:-6vw;padding:0 max(5vw,16px) 56px;display:grid;gap:18px;justify-items:center;text-align:center}
+.hero .tag{font:italic 600 clamp(20px,2.6vw,30px) 'Playfair Display',serif;color:var(--paper)}
+.hero p{margin:0;max-width:60ch;color:var(--mut)}
+.btns{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;border-radius:6px;font:600 16px Inter;text-decoration:none;border:2px solid var(--gold);color:var(--gold);background:none;cursor:pointer}
+.btn.p{background:var(--red);border-color:var(--gold);color:var(--paper)}
+.btn:hover,.btn:focus-visible{outline:none;box-shadow:0 0 0 3px #d9a44166;filter:brightness(1.12)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.chips b{font:500 13px Inter;padding:5px 12px;border:1px solid #d9a44166;border-radius:99px;color:var(--mut)}
+.trail{aspect-ratio:16/9;max-height:72vh;margin:0 auto;border:3px solid var(--gold);border-radius:6px;display:grid;place-items:center;text-align:center;background:radial-gradient(ellipse at 50% 40%,#3a1a14,#120c0a 75%);padding:20px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.tabs button{min-height:44px;padding:0 18px;border-radius:6px;border:2px solid #d9a44166;background:none;color:var(--mut);font:600 15px Inter;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--red);border-color:var(--gold);color:var(--paper)}
+video.trail{display:block;width:100%;padding:0;background:#000;object-fit:contain}
+.cd{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.cd div{min-width:74px;padding:10px 8px;border:2px solid var(--gold);border-radius:6px;background:#120c0acc;text-align:center}
+.cd b{display:block;font:900 clamp(26px,4vw,36px)/1 'Playfair Display',serif;color:var(--gold);font-variant-numeric:tabular-nums}
+.cd small{font-size:13px;color:var(--mut)}
+.cd .live{margin:0;font:900 26px 'Playfair Display',serif;color:var(--gold)}
+.gal video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+#lb video{max-width:min(94vw,1280px);max-height:78vh;border:3px solid var(--gold);background:#000}
+.trail .play{width:84px;height:84px;margin:0 auto 14px;border-radius:50%;border:3px solid var(--gold);display:grid;place-items:center;font-size:30px;padding-left:6px;color:var(--gold)}
+.trail p{margin:0;color:var(--mut)}
+.story{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:start}
+.story p{margin:0 0 16px;font-size:17px;max-width:62ch}
+blockquote{margin:0;padding:34px 30px;background:var(--nar);color:var(--paper);border-radius:4px;border-top:6px solid var(--red);font:italic 700 clamp(26px,3vw,36px)/1.2 'Playfair Display',serif;position:relative}
+blockquote small{display:block;margin-top:16px;font:500 14px Inter;color:var(--mut);font-style:normal}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr))}
+.card{padding:24px;border-radius:4px;background:#1d1411;border:1px solid #d9a44144;border-top:4px solid var(--red)}
+.card h3{font-size:22px;color:var(--gold);margin-bottom:8px}
+.card p{margin:0;color:var(--mut)}
+.paper .card{background:#fff6e0;border-color:#7a142033;border-top-color:var(--red)}
+.paper .card h3{color:var(--red)}
+.paper .card p{color:var(--nar)}
+.chr{grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr))}
+.chr .card h3{display:flex;gap:10px;align-items:center}
+.chr .card small{display:block;margin-bottom:8px;font-weight:600;color:#7a5a3a}
+.gal{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:14px}
+.gal button{flex:0 0 min(86%,520px);scroll-snap-align:start;padding:0;border:3px solid var(--gold);border-radius:4px;background:#000;cursor:zoom-in;position:relative}
+.gal img{display:block;width:100%;height:auto;aspect-ratio:16/9;image-rendering:auto}
+.gal span{position:absolute;left:0;right:0;bottom:0;padding:22px 14px 10px;text-align:left;font:600 14px Inter;background:linear-gradient(#0000,#000d);color:var(--paper)}
+.gal button:focus-visible{outline:3px solid var(--paper);outline-offset:3px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(360px,100%),1fr));gap:clamp(24px,4vw,48px);align-items:start}
+.dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:0 18px}
+.dl dt{padding:10px 0;border-bottom:1px solid #d9a44133;color:var(--gold);font-weight:600;white-space:nowrap}
+.paper .dl dt{color:var(--red);border-color:#7a142033}
+.paper .dl dd{border-color:#7a142033}
+.dl dd{padding:10px 0;border-bottom:1px solid #d9a44133;margin:0}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{padding:9px 10px;border-bottom:1px solid #d9a44133;text-align:left}
+th{color:var(--gold);font-weight:600}
+.notice{margin-top:18px;padding:14px 18px;border-left:5px solid var(--gold);background:#d9a4411c;border-radius:0 4px 4px 0}
+.paper .notice{background:#7a14201a;border-color:var(--red)}
+ul.plain{margin:0;padding-left:20px;display:grid;gap:8px}
+.kit{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(190px,100%),1fr));gap:12px;margin:16px 0}
+.kit a{display:grid;gap:8px;padding:10px;border:1px solid #7a142044;border-radius:4px;text-decoration:none;background:#fff6e0;color:var(--nar);font-weight:600;font-size:14px}
+.kit a:hover,.kit a:focus-visible{border-color:var(--red);outline:none;box-shadow:0 0 0 3px #7a142033}
+.kit img{width:100%;aspect-ratio:16/9;object-fit:contain;background:var(--ink);border-radius:3px}
+.kit small{font-weight:400;color:#6a5440}
+form{display:grid;gap:14px}
+label{display:grid;gap:6px;font-weight:600;font-size:15px}
+input,select,textarea{font:16px Inter;padding:12px 14px;border-radius:4px;border:2px solid #d9a44166;background:#1d1411;color:var(--paper);min-height:48px;width:100%}
+textarea{min-height:140px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px #d9a44144}
+.chk{display:flex;gap:12px;align-items:flex-start;font-weight:400;font-size:14px}
+.chk input{width:22px;min-height:22px;margin-top:2px;flex:none;accent-color:var(--red)}
+#fo{min-height:24px;font-weight:600}
+.soc{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0 0;padding:0;list-style:none}
+.soc a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid #d9a44188;border-radius:99px;text-decoration:none;font-size:15px}
+.soc a:hover,.soc a:focus-visible{background:var(--red);outline:none}
+details{border-top:1px solid #7a142033;padding:12px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer{padding:36px max(5vw,16px);border-top:3px solid var(--red);display:grid;gap:12px;text-align:center;color:var(--mut);font-size:14px}
+footer nav{all:unset;display:flex;gap:6px 18px;flex-wrap:wrap;justify-content:center}
+#lb{position:fixed;inset:0;z-index:60;background:#000e;display:none;place-items:center;padding:16px}
+#lb.on{display:grid}
+#lb figure{margin:0;display:grid;gap:10px;justify-items:center}
+#lb img{max-width:min(94vw,1280px);max-height:78vh;border:3px solid var(--gold);background:#000}
+#lb .x{position:absolute;display:grid;place-items:center;width:52px;height:52px;border-radius:50%;border:1px solid #fff5;background:#000a;cursor:pointer;font-size:22px;color:var(--paper)}
+@media(max-width:800px){.story{grid-template-columns:1fr}.hero .in{margin-top:0;padding-top:24px}.hero img{aspect-ratio:auto;max-height:60vh;object-fit:cover;object-position:50% 40%}nav b{display:none}.dl{grid-template-columns:1fr}.dl dt{border:0;padding-bottom:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<nav aria-label="Principal"><b>Anyone Watching? X</b><div class="l"><a href="#historia">Historia</a><a href="#juego">El juego</a><a href="#galeria">Galería</a><a href="#personajes">Personajes</a><a href="#equipo">Equipo</a><a href="#prensa">Prensa</a><a href="#contacto">Contacto</a><a class="cta" href="#descargar">Descargar</a></div></nav>
+
+<header class="hero" id="inicio"><h1 class="sr">Anyone Watching? X: una función de sombras en tres actos</h1>
+ <img src="assets/portada.jpg" alt="Portada de Anyone Watching? X: letras negras cosidas con hilo rojo sobre un telón de teatro, y la silueta de una espectadora en la fila 3" width="1920" height="1080">
+ <div class="in"><p class="tag">Una función de sombras en tres actos</p>
+ <p>Plataformas y acción 2D en un teatro de papel. Eres la sombra de un rey, acabas de cortarte los hilos, y alguien lleva toda la función mirando.</p>
+ <div class="chips"><b>Plataformas y acción 2D</b><b>Windows</b><b>Español, inglés y francés</b><b>Estreno: 13 de diciembre de 2026</b></div>
+ <div class="cd" id="cd" aria-label="Cuenta regresiva al estreno"><div><b>00</b><small>días</small></div><div><b>00</b><small>horas</small></div><div><b>00</b><small>min</small></div><div><b>00</b><small>seg</small></div></div>
+ <div class="btns"><a class="btn p" href="#descargar" id="itch1">Próximamente en itch.io</a><a class="btn" href="#trailer">Ver los tráilers</a></div></div></header>
+<div class="valance"></div>
+
+<section class="band" id="trailer"><div class="in"><h2>Alza el telón</h2><p class="sub">Dos tráilers, dos funciones distintas.</p>
+ <div class="tabs" role="tablist"><button role="tab" aria-selected="true" data-t="0">Fuera del guion</button><button role="tab" aria-selected="false" data-t="1">Lo que el rey no quiere mirar</button></div>
+ <video id="tv" class="trail" controls preload="metadata" playsinline poster="assets/poster_trailer_1.jpg" src="assets/trailer_fuera_del_guion.mp4"></video></div></section>
+
+<div class="valance p"></div>
+<section class="band paper" id="historia"><div class="in story"><div><h2>La función no se detiene</h2>
+ <p>Cada noche, el Rey Titiritero monta la misma función: un espectáculo enorme, sin pausa, para tener la cabeza ocupada y no pensar en sus errores. Tú eres su sombra. Llevas toda la vida bailando a su ritmo, atada a sus hilos.</p>
+ <p><b>Hasta esta noche.</b></p>
+ <p>La sombra se corta los hilos y se sale del guion. Ahora tiene que cruzar el Bosque de Ceniza, la Cripta Carmesí y el Trono del Vacío entre marionetas de papel que no saben hacer otra cosa que obedecer, mientras el narrador intenta que la obra siga como si nada… y el público no deja de hablar.</p>
+ <p>Porque en la sala hay una butaca que nunca se vacía. Fila 3. Siempre la misma.</p></div>
+ <blockquote>Fila 3. Siempre la misma.<small>Tres actos, un solo final.</small></blockquote></div></section>
+
+<section class="band" id="juego"><div class="in"><h2>Un teatro que se deshace</h2><p class="sub">Un metroidvania corto donde el escenario es parte del juego.</p>
+ <div class="grid" id="feats"></div></div></section>
+
+<div class="valance p"></div>
+<section class="band paper" id="galeria"><div class="in"><h2>Desde el escenario</h2><p class="sub">Capturas y momentos en movimiento. Toca una para verla grande.</p>
+ <div class="gal" id="gal"></div></div></section>
+
+<section class="band" id="personajes"><div class="in"><h2>El reparto</h2><p class="sub">Quienes suben al escenario. Y quien mira desde la sala.</p>
+ <div class="grid chr" id="chars"></div></div></section>
+
+<div class="valance p"></div>
+<section class="band paper" id="descargar"><div class="in"><h2>Entra en la función</h2><p class="sub">Para Windows. Estreno el 13 de diciembre de 2026.</p>
+ <div class="two"><div><dl class="dl" id="ficha"></dl>
+  <div class="btns" style="justify-content:flex-start;margin-top:22px"><a class="btn p" href="#contacto" id="itch">Próximamente en itch.io</a><a class="btn" style="color:var(--red);border-color:var(--red)" href="#contacto">Avísame del lanzamiento</a></div>
+  <div class="notice">Textos del juego en español, inglés y francés.</div></div>
+  <div><h3 style="font-size:26px;margin-bottom:10px">Requisitos (PC)</h3><dl class="dl" id="req" style="color:var(--nar)"></dl></div></div>
+ <h3 style="font-size:26px;margin:36px 0 10px">Controles</h3><div class="scroll"><table><thead><tr><th>Acción</th><th>Teclado y ratón</th><th>Mando (Xbox o compatible)</th></tr></thead><tbody id="ctl"></tbody></table></div></div></section>
+
+<section class="band" id="equipo"><div class="in"><h2>Quién está detrás</h2>
+ <div class="two"><div><p class="sub" style="margin-bottom:12px"><b>migue</b>: idea, historia, final, frases del público y dirección creativa. Desarrollador indie de Colombia.</p>
+ <p class="sub">Hecho con ayuda de inteligencia artificial (Claude) para la programación, la música, los efectos, parte del arte y las cinemáticas, siempre bajo la dirección del autor. Lo decimos con claridad porque creemos que el público merece saberlo.</p></div>
+ <div><h3 style="font-size:24px;color:var(--gold);margin-bottom:10px">Arte y audio de terceros, con licencia</h3><ul class="plain"><li><b>Jesshiyoo</b>: protagonista</li><li><b>Hypnobius</b>: interfaz</li><li><b>Escape Pixel</b>: enemigos y jefes</li><li><b>GGBotNet</b>: tipografías</li><li><b>Dillon Becker</b>: voces (CC BY 4.0)</li></ul></div></div></div></section>
+
+<div class="valance p"></div>
+<section class="band paper" id="prensa"><div class="in"><h2>Prensa</h2><p class="sub">Todo lo necesario para escribir sobre el juego. Puedes usar estos materiales libremente.</p>
+ <div class="two"><div><h3 style="font-size:24px;color:var(--red);margin-bottom:8px">Descripción corta</h3><p id="desc" style="margin:0 0 12px">Eres la sombra de un rey que se condenó a una función sin fin para no pensar en lo que perdió. Una noche, la sombra se corta los hilos. Atraviesa los tres actos de un teatro de sombras… y descubre quién lleva toda la función mirando desde la fila 3.</p><button class="btn" style="color:var(--red);border-color:var(--red)" id="cp">Copiar descripción</button><span id="cpo" role="status" style="margin-left:12px;font-weight:600"></span></div>
+ <div><h3 style="font-size:24px;color:var(--red);margin-bottom:8px">Datos rápidos</h3><ul class="plain"><li>Título: Anyone Watching? X</li><li>Género: plataformas y acción 2D (metroidvania corto)</li><li>Plataforma: PC con Windows</li><li>Idiomas: español, inglés y francés</li><li>Estreno: 13 de diciembre de 2026</li><li>Desarrollador: migue, Colombia</li></ul></div></div>
+ <div class="kit" id="kit"></div></div></section>
+
+<section class="band" id="contacto"><div class="in"><h2>Hablemos</h2><p class="sub">Prensa, colaboraciones, ayuda con el juego o simplemente saludar. Respondemos con calma, pero respondemos.</p>
+ <div class="two"><form id="cf" novalidate><label>Nombre<input id="cn" autocomplete="name" required></label><label>Correo<input id="ce" type="email" autocomplete="email" required></label>
+  <label>Asunto<select id="cs"><option>Comentario sobre el juego</option><option>Prensa o reseña</option><option>Colaboración</option><option>Ayuda técnica</option><option>Otro</option></select></label>
+  <label>Mensaje<textarea id="cm" required></textarea></label>
+  <label class="chk"><input id="cc" type="checkbox" required><span>Acepto que usen mi nombre y correo solo para responderme. Lee el <a href="#privacidad">aviso de privacidad</a>.</span></label>
+  <button class="btn p" type="submit">Enviar mensaje</button><div id="fo" role="status" aria-live="polite"></div></form>
+ <div><h3 style="font-size:26px;color:var(--gold);margin-bottom:8px">Escríbenos directo</h3><p style="margin:0">Correo: <a id="mail" href="mailto:contacto@ejemplo.com">contacto@ejemplo.com</a></p>
+  <h3 style="font-size:26px;color:var(--gold);margin:28px 0 0">Síguenos</h3><ul class="soc" id="soc"></ul></div></div></div></section>
+
+<div class="valance p"></div>
+<section class="band paper" id="privacidad"><div class="in"><h2>Aviso de privacidad</h2>
+ <p style="max-width:70ch;margin:0 0 12px">El juego no recoge ningún dato personal. Este sitio solo recibe la información que tú escribes en el formulario de contacto: nombre, correo y mensaje.</p>
+ <details><summary>Cómo usamos tus datos</summary><p style="max-width:70ch">Usamos esos datos únicamente para responder tu mensaje. No los vendemos, no los compartimos con terceros y no te enviamos publicidad que no hayas pedido. Si pides que te avisemos del lanzamiento, usamos tu correo solo para eso. De acuerdo con la Ley 1581 de 2012 de Colombia, puedes pedir en cualquier momento que consultemos, corrijamos o borremos tus datos escribiendo al correo de contacto.</p></details></div></section>
+
+<footer><nav aria-label="Pie"><a href="#historia">Historia</a><a href="#galeria">Galería</a><a href="#descargar">Descargar</a><a href="#prensa">Prensa</a><a href="#contacto">Contacto</a><a href="#privacidad">Privacidad</a></nav>
+ <div>© 2026 migue. Anyone Watching? X Todos los derechos reservados. Hecho con ayuda de IA bajo dirección del autor.</div></footer>
+
+<div id="lb" role="dialog" aria-label="Captura ampliada"><figure><img id="lbi" alt=""><video id="lbv" muted loop playsinline controls hidden></video><figcaption id="lbc"></figcaption></figure><button class="x" id="lbx" style="top:14px;right:14px" aria-label="Cerrar">✕</button><button class="x" id="lbp" style="left:10px;top:50%" aria-label="Anterior">‹</button><button class="x" id="lbn" style="right:10px;top:50%" aria-label="Siguiente">›</button></div>
+
+<script>{
+/* CONFIGURACION: cambia estos datos y listo */
+const CFG={email:'garciavascomiguel1@gmail.com',itch:'https://miguelx-valhalla.itch.io/anyone-watching-x',formEndpoint:'',/* pega aqui tu URL de Formspree: https://formspree.io/f/xxxx */
+ social:[['YouTube','https://youtube.com/@anyonewatchingx'],['TikTok','https://www.tiktok.com/@anyone.watching.x']],
+ fecha:'13 de diciembre de 2026',precio:'Por anunciar',estreno:Date.UTC(2026,11,13,5)};
+const FE=[['Un teatro de sombras vivo','Cada sala es una escena sobre una tela iluminada, y el telón cae entre una y otra.'],
+['El público te está mirando','Comenta, se burla, aplaude tus esquivas… y a veces dice lo que nadie se atreve a decir. Encadena esquivas y te pedirá un golpe de efecto de doble daño.'],
+['Combate de papel','Desvía en el último instante, atraviesa a las marionetas para sacudirles los hilos y suelta palomas de sombra con las manos.'],
+['Heridas que se cosen','Los golpes rasgan tu papel, y curarte es remendarlo.'],
+['Ecos escondidos','Recuerdos del rey repartidos por el decorado, para quien quiera saber más.'],
+['Un decorado que se deshace','Los fondos son recortes de papel calado: acto a acto, la función del rey se viene abajo. Y alguien sigue moviéndolo desde el telar.'],
+['La luz quema','En el último acto, la sombra tiene que esconderse de los reflectores del teatro.'],
+['Un último acto épico','El Rey Titiritero flota en el centro del escenario y toca seis reflectores como si fueran marionetas. Quédate en la oscuridad.'],
+['Dos funciones, un final','Elige entre «Función de estreno» (más fácil) y «Función de gala». Un solo final, escrito para esta historia.']];
+const CH=[['La Sombra','Protagonista','Se cortó los hilos y ya no sigue el guion.'],['El Rey Titiritero','Dueño de la función','Tira de todos los hilos… menos del suyo.'],['El Narrador','Voz de la obra','Cuenta la historia escribiendo sobre la tela y no soporta que se salga del guion.'],['El Público','La sala entera','Mira, se burla, aplaude… y a veces dice cosas que duelen.'],['Vesper','El apuntador','Se sabe la obra entera, incluso lo que no figura en ninguna página.'],['Nadie','El utilero','El que arregla lo que se rompe entre escena y escena.'],['Hermana Ilde y la Voz sin dueño','Entre bastidores','Otras figuras que esperan fuera del foco.'],['Los jefes','Tres actos, tres guardianes','El Guardián de Ceniza, el Señor Carmesí y el propio Rey.']];
+const SH=[['captura_1_menu','Menú principal'],['captura_2_bosque','El Bosque de Ceniza'],['captura_3_cripta','La Cripta Carmesí'],['captura_4_vacio','El Trono del Vacío'],['captura_6_tras_el_telon','Entre bambalinas: tras el telón'],['captura_5_rey_ultimo_acto','El último acto: el Rey Titiritero'],['gif_combate_carmesi','Combate contra el Señor Carmesí','v'],['gif_hilos_intro','Los hilos: el comienzo de la función','v']];
+const FI=[['Género','Plataformas y acción 2D'],['Plataforma','PC con Windows'],['Idiomas','Español, inglés y francés'],['Lanzamiento',CFG.fecha],['Precio',CFG.precio]];
+const RQ=[['Sistema','Windows 10 u 11 (64 bits)'],['Gráficos','Compatibles con OpenGL 3.3'],['Memoria','2 GB de RAM'],['Espacio','Unos 40 MB'],['Controles','Teclado y ratón, o mando']];
+const CT=[['Moverse','A/D o flechas','Stick o cruceta'],['Saltar','Espacio','A'],['Atacar','J/K o clic','X/Y'],['Desviar','F','LT'],['Paso de Sombra','Shift','RB'],['Paloma de Manos','L','B'],['Curarse','Q','LB'],['Interactuar','E','—'],['Pausar','Esc','Start']];
+const $=id=>document.getElementById(id);
+$('feats').innerHTML=FE.map(f=>`<div class="card"><h3>${f[0]}</h3><p>${f[1]}</p></div>`).join('');
+$('chars').innerHTML=CH.map(c=>`<div class="card"><h3>${c[0]}</h3><small>${c[1]}</small><p>${c[2]}</p></div>`).join('');
+const med=(s,cls)=>s[2]?`<video src="assets/${s[0]}.mp4" poster="assets/poster_${s[0].replace('gif_','gif_').replace('gif_combate_carmesi','gif_carmesi').replace('gif_hilos_intro','gif_hilos')}.jpg" muted loop autoplay playsinline aria-label="${s[1]}"></video>`:`<img src="assets/${s[0]}.png" alt="Captura del juego: ${s[1]}" loading="lazy" width="960" height="540">`;
+$('gal').innerHTML=SH.map((s,i)=>`<button data-i="${i}" aria-label="Ampliar: ${s[1]}">${med(s)}<span>${s[1]}</span></button>`).join('');
+$('ficha').innerHTML=FI.map(f=>`<dt>${f[0]}</dt><dd>${f[1]}</dd>`).join('');
+$('req').innerHTML=RQ.map(f=>`<dt style="color:var(--red)">${f[0]}</dt><dd>${f[1]}</dd>`).join('');
+$('ctl').innerHTML=CT.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td></tr>`).join('');
+$('kit').innerHTML=[['logo_transparente','Logo (PNG transparente)'],['portada','Portada (PNG)']].map(k=>`<a href="assets/${k[0]}.png" download><img src="assets/${k[0]}.${k[0]=='portada'?'jpg':'png'}" alt="" loading="lazy"><span>${k[1]}</span></a>`).join('')+SH.filter(s=>!s[2]).map(s=>`<a href="assets/${s[0]}.png" download><img src="assets/${s[0]}.png" alt="" loading="lazy"><span>${s[1]}<br><small>Captura 960×540</small></span></a>`).join('')+[['combate_jefe_carmesi','poster_gif_carmesi','Combate contra el Señor Carmesí'],['hilos_intro','poster_gif_hilos','Los hilos']].map(k=>`<a href="assets/${k[0]}.gif" download><img src="assets/${k[1]}.jpg" alt="" loading="lazy"><span>${k[2]}<br><small>GIF animado</small></span></a>`).join('')+[['trailer_fuera_del_guion','poster_trailer_1','Tráiler: Fuera del guion'],['trailer_lo_que_el_rey_no_quiere_mirar','poster_trailer_2','Tráiler: Lo que el rey no quiere mirar']].map(k=>`<a href="assets/${k[0]}.mp4" download><img src="assets/${k[1]}.jpg" alt="" loading="lazy"><span>${k[2]}<br><small>Video MP4 1080p</small></span></a>`).join('');
+$('soc').innerHTML=CFG.social.map(s=>`<li><a href="${s[1]}" rel="noopener">${s[0]}</a></li>`).join('');
+$('mail').textContent=CFG.email;$('mail').href='mailto:'+CFG.email;
+/* los botones de descarga se activan solos el dia del estreno */
+const openItch=()=>{if(CFG.itch&&Date.now()>=CFG.estreno)['itch','itch1'].forEach(i=>{$(i).href=CFG.itch;$(i).textContent='Descargar en itch.io';$(i).rel='noopener'})};openItch();
+const TR=[['trailer_fuera_del_guion','poster_trailer_1'],['trailer_lo_que_el_rey_no_quiere_mirar','poster_trailer_2']];
+document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{const t=TR[+b.dataset.t],v=$('tv');v.pause();v.poster='assets/'+t[1]+'.jpg';v.src='assets/'+t[0]+'.mp4';document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-selected',x==b))}));
+const cdb=[...$('cd').querySelectorAll('b')];
+const cd=()=>{const t=Math.max(0,(CFG.estreno-Date.now())/1e3|0);if(!t){$('cd').innerHTML='<p class="live">¡Ya está en cartelera!</p>';openItch();clearInterval(cdi);return}const v=[t/86400|0,t/3600%24|0,t/60%60|0,t%60];cdb.forEach((b,i)=>b.textContent=String(v[i]).padStart(2,'0'))};
+const cdi=setInterval(cd,1000);cd();
+/* foco que sigue al cursor */
+const hero=$('inicio');hero.addEventListener('pointermove',e=>{const r=hero.getBoundingClientRect();hero.style.setProperty('--mx',(e.clientX-r.left)+'px');hero.style.setProperty('--my',(e.clientY-r.top)+'px')});
+/* galeria */
+const lb=$('lb');let ci=0;
+const show=i=>{ci=(i+SH.length)%SH.length;const v=SH[ci][2];$('lbi').hidden=!!v;$('lbv').hidden=!v;if(v){$('lbv').src='assets/'+SH[ci][0]+'.mp4';$('lbv').play().catch(()=>{})}else{$('lbv').removeAttribute('src');$('lbi').src='assets/'+SH[ci][0]+'.png'}$('lbi').alt='Captura del juego: '+SH[ci][1];$('lbc').textContent=SH[ci][1];lb.classList.add('on');$('lbx').focus()};
+const close=()=>{lb.classList.remove('on');$('lbv').pause();const b=document.querySelector(`.gal button[data-i="${ci}"]`);if(b)b.focus()};
+$('gal').addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(+b.dataset.i)});
+$('lbx').addEventListener('click',close);$('lbp').addEventListener('click',()=>show(ci-1));$('lbn').addEventListener('click',()=>show(ci+1));
+lb.addEventListener('click',e=>{if(e.target==lb)close()});
+addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key=='Escape')close();if(e.key=='ArrowLeft')show(ci-1);if(e.key=='ArrowRight')show(ci+1)});
+/* copiar descripcion */
+$('cp').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('desc').textContent);$('cpo').textContent='Copiado'}catch(e){$('cpo').textContent='Selecciona el texto y copia con Ctrl+C'}});
+/* formulario */
+$('cf').addEventListener('submit',async e=>{e.preventDefault();const o=$('fo');
+ if(!$('cn').value.trim()||!/^\S+@\S+\.\S+$/.test($('ce').value)||!$('cm').value.trim()||!$('cc').checked){o.textContent='Revisa tu nombre, un correo válido, el mensaje y la casilla de aceptación.';return}
+ const d={name:$('cn').value,email:$('ce').value,subject:$('cs').value,message:$('cm').value};
+ if(!CFG.formEndpoint){o.textContent='El envío automático aún no está activo. Escríbenos directamente a '+CFG.email+'.';return}
+ try{const r=await fetch(CFG.formEndpoint,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(d)});if(!r.ok)throw 0;o.textContent='¡Mensaje enviado! Te responderemos pronto.';$('cf').reset()}catch(x){o.textContent='No se pudo enviar. Escríbenos a '+CFG.email+'.'}});
+}</script></body></html>
